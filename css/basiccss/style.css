@@ -1,0 +1,14 @@
+div{
+    width:10px;
+    height:100px;
+    background-color: cornflowerblue;
+    font-size:50px;/*h1*/
+    h1{
+        color: blueviolet;
+    
+    }
+    p{
+        font-size:30px;
+        color:aqua;
+    }
+}

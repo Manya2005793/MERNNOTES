@@ -1,0 +1,48 @@
+/*id selector*/
+#manya{
+    color:red;
+    background-color: aqua;
+    font-size: 30px;
+}
+.manya{
+    color:blueviolet;
+    background-color: azure;
+    font-size: 40px;
+}
+/*attribute*/
+a[herf="http://google.com"]{
+font-size: 50px;
+color: crimson;
+}
+/*universal*/
+*{
+    margin:0;
+    padding:0;
+    background-color: chocolate;
+    border: 2px solid beiger;
+    combinator
+    /*descendent*/
+    div h3 {
+        font-size: 30px;
+        color:blue
+    }
+}
+/*psedo class*/
+/*haveri*/
+.box{
+    width:200px;
+    height: 200px;
+    background-color: aquamarine;
+    border: 2px solid black;
+}
+.box:haveri{
+    background-color: aqua;
+    width:100px;
+    height:100px;
+}
+/*focus*/
+input[type="trxt"]{
+    background-color: aqua;
+    font-size: 50px;
+
+}
